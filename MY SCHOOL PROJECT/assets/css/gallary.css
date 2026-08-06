@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+.topbar {
+   color: #1114bc;
+  padding: 0px 40px;
+  background: #621d1d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 30px;
+}
+.info {
+  display: flex;
+  gap: 50px;
+}
+
+.socialmedia {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar {
+   display: flex;
+  background-color: rgb(59, 185, 145);
+  height: 70px;
+  align-items: center;
+  gap: 20px;
+  justify-content: space-between;
+  border-radius: 0 0 35px 35px;
+  padding: 0px 40px;
+  margin: 0px 40px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 40px;
+  justify-self: evenly;
+}
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  padding: 8px 15px;
+}
+.nav-links a:hover {
+  color: #007bff;
+}
+.nav-links a.active {
+  color: #ff0000;   
+  border-bottom: 3px solid #ff0000; 
+  font-weight: bold;
+}
+.logo {
+  width: 20%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+#hero {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('/assets/img/gallary.jpg');
+  background-size: cover;
+  background-position: top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: calc(100vh - 100px);
+}
+.socialicon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+body {
+    min-height: 60vh;
+}
+.LogIn span {
+  background-color: #1624a2;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  color: white;
+}
